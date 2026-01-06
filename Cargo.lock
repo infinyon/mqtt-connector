@@ -1221,7 +1221,7 @@ dependencies = [
 [[package]]
 name = "fluvio"
 version = "0.28.0"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "adaptive_backoff",
  "anyhow",
@@ -1259,7 +1259,7 @@ dependencies = [
 [[package]]
 name = "fluvio-compression"
 version = "0.3.5"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "bytes",
  "flate2",
@@ -1274,7 +1274,7 @@ dependencies = [
 [[package]]
 name = "fluvio-connector-common"
 version = "0.0.0"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "anyhow",
  "async-channel 1.9.0",
@@ -1298,7 +1298,7 @@ dependencies = [
 [[package]]
 name = "fluvio-connector-derive"
 version = "0.0.0"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1308,7 +1308,7 @@ dependencies = [
 [[package]]
 name = "fluvio-connector-package"
 version = "0.0.0"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "anyhow",
  "bytesize",
@@ -1329,7 +1329,7 @@ dependencies = [
 [[package]]
 name = "fluvio-controlplane-metadata"
 version = "0.31.0"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "anyhow",
  "base64 0.22.1",
@@ -1381,7 +1381,7 @@ dependencies = [
 [[package]]
 name = "fluvio-protocol"
 version = "0.12.4"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "bytes",
  "cfg-if",
@@ -1403,7 +1403,7 @@ dependencies = [
 [[package]]
 name = "fluvio-protocol-derive"
 version = "0.5.4"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1414,7 +1414,7 @@ dependencies = [
 [[package]]
 name = "fluvio-sc-schema"
 version = "0.26.0"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "anyhow",
  "fluvio-controlplane-metadata",
@@ -1430,7 +1430,7 @@ dependencies = [
 [[package]]
 name = "fluvio-smartengine"
 version = "0.8.6"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "anyhow",
  "cfg-if",
@@ -1452,7 +1452,7 @@ dependencies = [
 [[package]]
 name = "fluvio-smartmodule"
 version = "0.8.0"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "eyre",
  "fluvio-protocol",
@@ -1464,7 +1464,7 @@ dependencies = [
 [[package]]
 name = "fluvio-smartmodule-derive"
 version = "0.6.4"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1474,7 +1474,7 @@ dependencies = [
 [[package]]
 name = "fluvio-socket"
 version = "0.15.2"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "async-channel 1.9.0",
  "async-lock",
@@ -1499,7 +1499,7 @@ dependencies = [
 [[package]]
 name = "fluvio-spu-schema"
 version = "0.18.0"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "bytes",
  "derive_builder",
@@ -1517,7 +1517,7 @@ dependencies = [
 [[package]]
 name = "fluvio-stream-dispatcher"
 version = "0.13.7"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "anyhow",
  "async-channel 1.9.0",
@@ -1540,7 +1540,7 @@ dependencies = [
 [[package]]
 name = "fluvio-stream-model"
 version = "0.11.5"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "async-lock",
  "event-listener 5.4.0",
@@ -1553,7 +1553,7 @@ dependencies = [
 [[package]]
 name = "fluvio-types"
 version = "0.5.4"
-source = "git+https://github.com/infinyon/fluvio?tag=v0.17.3#411fe8fd930f1e9b78d836adf8a0e98635e8436b"
+source = "git+https://github.com/xpload32004/fluvio.git?rev=760887db81acb7baf68c01aa737357dc2337912e#760887db81acb7baf68c01aa737357dc2337912e"
 dependencies = [
  "event-listener 5.4.0",
  "schemars",
